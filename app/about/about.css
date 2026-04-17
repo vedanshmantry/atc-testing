@@ -1,0 +1,56 @@
+.story-image {
+  position: relative;
+  height: 400px;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.process-flow {
+  position: relative;
+}
+
+.process-step {
+  background: var(--white);
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  position: relative;
+  z-index: 2;
+}
+
+.step-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  background: var(--light-gray);
+  width: 80px;
+  height: 80px;
+  line-height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  color: var(--primary-color);
+}
+
+.process-step h3 {
+  font-family: 'Lato', sans-serif;
+  color: var(--primary-color);
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.team-photo-placeholder {
+  width: 120px;
+  height: 120px;
+  background-color: var(--light-gray);
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  font-size: 4rem;
+  line-height: 120px;
+  color: var(--primary-color);
+}
+
+.team-role {
+  color: var(--secondary-color);
+  font-weight: bold;
+}
